@@ -1,5 +1,5 @@
 
-import * as dotenv from "dotenv"
+
 
 import { db } from "../../src/poc2/db";
 import { runEtlJob } from "../../src/poc2/etlJob";
@@ -17,7 +17,7 @@ Given("the ETL job has run", async function () {
 When("I fetch the event from S3", async function () {
   const bucket = process.env.REACT_APP_S3_BUCKET_NAME;
   const key = process.env.REACT_APP_S3_KEY;
-  
+
 
   if (!bucket || !key) {
     throw new Error("S3 bucket or key environment variable is missing!");
