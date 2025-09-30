@@ -1,0 +1,11 @@
+{
+  "event_id": "12345",
+  "event_name": "user_signup",
+  "component_id": "service-qbg",
+  "timestamp": "2025-09-29T12:00:00Z",
+  "client_id": "real-xyz",
+  "user": {
+    "user_id": "user-456",
+    "govuk_signin_journey_id": "abscdert-wer-4330-9241-20d3d2fba5bc"
+  }
+}

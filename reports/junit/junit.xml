@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="1" failures="0" errors="0" time="3.814">
+  <testsuite name="etl.test.ts" errors="0" failures="0" skipped="0" timestamp="2025-09-26T15:22:57" time="1.515" tests="1">
+    <testcase classname="Raw-to-Stage ETL" name="should take event from S3 and write to stage + key_values tables" time="0.001">
+    </testcase>
+  </testsuite>
+</testsuites>

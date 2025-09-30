@@ -44,3 +44,23 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+## ==========================================================
+
+## This is my set-up command process below:
+## npx create-react-app . --template typescript
+## npm i "@types/jest" --D 
+## npm i "jest" --D
+## npm i "typescript" --D
+
+
+## To run the test, use the below command:
+## run the test with npm run test:ci or npm test
+##  OR npm run test:bdd (for bdd)
+
+
+## After the above set up, go to your installed package and remove the below:
+
+1. ## Remove App.test.tsx
+2. ## Remove Webvital
+3. ## Remove logo.svg
