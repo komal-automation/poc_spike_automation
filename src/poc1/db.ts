@@ -16,8 +16,7 @@ export const db = {
     // insert into DB 
     return {
 
-       user: { 
-         user_id: "127.0.0.1", 
+       user: {  
          govuk_signin_journey_id: "91d4f41f-ccc4-4330-9241-20d3d2fba5bc"},
     };
   },
